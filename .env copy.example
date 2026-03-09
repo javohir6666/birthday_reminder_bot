@@ -1,0 +1,8 @@
+# Telegram Bot (@BotFather dan)
+BOT_TOKEN=7925791714:AAF32qc2WuJVOPAf_RwTHfHGRfLVGBE71go
+
+# Backend API (Django server manzili)
+API_BASE_URL=http://127.0.0.1:8000
+
+# Bot uchun maxfiy kalit (production - API chaqiruvlarida X-Bot-Secret)
+BOT_API_SECRET=

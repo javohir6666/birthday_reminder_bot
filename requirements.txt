@@ -1,0 +1,12 @@
+# Backend
+Django>=6.0
+djangorestframework>=3.16
+
+# Bot
+python-telegram-bot>=22.0
+httpx>=0.27
+python-dotenv>=1.0
+
+# AI (tabrik, sovg'a maslahatchisi)
+openai>=1.0
+moviepy>=1.0
